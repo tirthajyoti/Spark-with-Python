@@ -7,3 +7,5 @@ Local Spark installation was initially blocked by the temporary filesystem size;
 Python 3.12 and 3.13 GitHub Actions matrix installs requirements, runs pytest, executes every notebook in a fresh kernel, and uploads executed notebooks. No failing notebook is silently excluded. Reduced training budgets and generated data test execution, not model quality.
 
 **Draft: do not merge until both CI jobs are green and any reported failures have been corrected.**
+
+The local Spark test reached execution but the sandbox blocked worker sockets. Pandas is constrained below 3 per the PySpark 4.3 compatibility warning; hosted CI is authoritative.
