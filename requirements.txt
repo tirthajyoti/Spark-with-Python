@@ -1,0 +1,14 @@
+# Python 3.10/3.11/3.12; use Java 17 (JDK) installed separately.
+# Spark 3.5 is selected for the historical RDD/MLlib notebooks.
+# The old optional Twitter streaming example has a separate manifest.
+# Some examples use removed pandas as_matrix(); migrate to to_numpy().
+notebook
+ipykernel
+ipython
+pyspark>=3.5,<4
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+faker
