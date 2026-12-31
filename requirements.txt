@@ -1,14 +1,11 @@
-# Python 3.10/3.11/3.12; use Java 17 (JDK) installed separately.
-# Spark 3.5 is selected for the historical RDD/MLlib notebooks.
-# The old optional Twitter streaming example has a separate manifest.
-# Some examples use removed pandas as_matrix(); migrate to to_numpy().
-notebook
-ipykernel
-ipython
-pyspark>=3.5,<4
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-faker
+# Python 3.12/3.13; install Java 21 independently.
+notebook>=7,<8
+ipykernel>=6,<8
+pyspark>=4.3,<4.4
+numpy>=2,<3
+pandas>=2.2,<4
+pyarrow>=15,<28
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+scikit-learn>=1.6,<2
+faker>=30,<50
