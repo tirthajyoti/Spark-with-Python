@@ -1,0 +1,5 @@
+# Optional archival Twitter streaming example (TweetRead.py).
+# StreamListener was removed in Tweepy 4. The historical Twitter API may no
+# longer be available with current X credentials; migration is likely needed.
+-r requirements.txt
+tweepy>=3.10,<4
