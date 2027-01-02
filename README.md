@@ -134,3 +134,18 @@ Catalyst's extensible design has two purposes.
 
 * Makes it easy to add new optimization techniques and features to Spark SQL, especially to tackle diverse problems around Big Data, semi-structured data, and advanced analytics
 * Ease of being able to extend the optimizer—for example, by adding data source-specific rules that can push filtering or aggregation into external storage systems or support for new data types
+
+
+## Reproducible notebook execution
+
+Use Python 3.12 or 3.13 in an isolated environment. From the repository root:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py --ci
+```
+
+Use `python -m notebook` for interactive exploration. GitHub Actions executes
+all notebooks in new kernels and uploads outputs as artifacts; checked-in
+notebooks intentionally have no stale execution outputs. See MODERNIZATION_REPORT.md.
